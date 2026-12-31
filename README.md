@@ -9,7 +9,7 @@ Your addon shows a buff in its own way, and [ElvUI](https://github.com/tukui-org
 This library **leaves it out there**, and puts everything back when the player switches that off.
 
 > [!NOTE]
-> **Inspiration:** Soakbar and Lightsworn's Combat Tracker. Both had an option for this with nearly the same code, and
+> **Inspiration:** Soakbar and Lightwork's Combat Tracker. Both had an option for this with nearly the same code, and
 > with both on, each took the other's list for the player's own.
 
 ## How it works
